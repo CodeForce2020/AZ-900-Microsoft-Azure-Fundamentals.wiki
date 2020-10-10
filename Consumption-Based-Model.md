@@ -10,7 +10,7 @@ A consumption-based model has many benefits, including:
 - The ability to pay for additional resources when they are needed.
 - The ability to stop paying for resources that are no longer needed.
 
-!(https://docs.microsoft.com/en-us/learn/azure-fundamentals/fundamental-azure-concepts/media/consumption-based-model-1.png)
+![Consumption Based Model](https://docs.microsoft.com/en-us/learn/azure-fundamentals/fundamental-azure-concepts/media/consumption-based-model-1.png)
 
 
 ---
