@@ -10,3 +10,4 @@ Your ability for your service to remain available by ensuring there is NO single
 - Azure Load Balancer: A load balancer allows you to evenly distribute traffic to multiple servers in one or more datacenters. 
 
 If a data center or server becomes unavailable (unhealthy) the load balancer will route the traffic to only available datacenters with servers. 
+---
