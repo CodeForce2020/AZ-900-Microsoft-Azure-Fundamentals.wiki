@@ -4,7 +4,7 @@
 |   |Definition| Description| Advantages | Disadvantages |
 |---|---|---|---|---|
 |**IaaS** |Infrastructure-as-a-Service |This cloud service model is the closest to managing physical servers; a cloud provider will keep the hardware up-to-date, but operating system maintenance and network configuration is left to the cloud tenant. For example: Azure Virtual Machines are fully operational virtual compute devices running in Microsoft's datacenters. 
-- An advantage of this cloud service model is rapid deployment of new compute devices; 
+> An advantage of this cloud service model is rapid deployment of new compute devices; 
 - Setting up a new virtual machine is considerably faster than procuring, installing, and configuring a physical server.|  | 
 - No CapEx. Users have no upfront costs.
 
