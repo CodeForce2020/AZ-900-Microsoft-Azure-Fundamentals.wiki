@@ -12,7 +12,7 @@ In other words, when A Corporation owns its infrastructure, it buys equipment th
 Cloud services, on the other hand, are categorized as an **Operating Expense (OpEx)**, because of their consumption model. Under this scheme, there is no asset for The Corporation to amortize, and its cloud service provider (Azure) manages the costs that are associated with the purchase and lifespan of the physical equipment. As a result, OpEx has a direct impact on net profit, taxable income, and the associated expenses on the balance sheet.
 
 To summarize: 
-- **CapEx requires significant up-front financial costs**, as well ongoing maintainence and support expenditures. 
+- **CapEx requires significant up-front financial costs**, as well ongoing maintenance and support expenditures. 
 - **OpEx is a consumption-based model**, so The Corporation is only responsible for the cost of the computing resources that it uses.
 
 
