@@ -1,0 +1,1 @@
+# [Elasticity](https://docs.microsoft.com/en-us/learn/modules/fundamental-azure-concepts/benefits-of-cloud-computing)
