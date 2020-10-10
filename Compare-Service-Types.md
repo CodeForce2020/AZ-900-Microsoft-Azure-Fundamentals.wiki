@@ -30,6 +30,11 @@ IaaS is the most flexible category of cloud services. It aims to give you comple
 
 **Disadvantages:**
 
+- **Management**. The shared responsibility model applies; the user manages and maintains the services they have provisioned, and the cloud provider manages and maintains the cloud infrastructure.
+
+---
+
+
 ![]()
 
 ---
