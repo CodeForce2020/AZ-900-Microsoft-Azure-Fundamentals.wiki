@@ -1,5 +1,5 @@
 
-# HIGH AVAILABILITY
+# [HIGH AVAILABILITY](https://docs.microsoft.com/en-us/learn/modules/fundamental-azure-concepts/benefits-of-cloud-computing)
 Depending on the service-level agreement (SLA) that you choose, your cloud-based applications can provide a continuous user experience with no apparent downtime even when things go wrong.
 
 Your ability for your service to remain available by ensuring there is NO single point of failure and or ensure a certain level of performance. 
