@@ -93,4 +93,6 @@ SaaS provides the same benefits as IaaS, but again there some additional benefit
 
 ![Cloud Service Categories](https://docs.microsoft.com/en-us/learn/azure-fundamentals/fundamental-azure-concepts/media/iaas-paas-saas.png)
 
+
+
 ---
