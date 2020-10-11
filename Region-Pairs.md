@@ -66,13 +66,13 @@ No. Some Azure services rely upon regional pairs, such as [Azure's redundant sto
 
 However, **you can create your own disaster recovery solution** by building services in any number of regions and leveraging Azure services to pair them.
 
-For example, you can use Azure services such as AzCopy to schedule data backups to a Storage account in a different region. Using Azure DNS and Azure Traffic Manager, customers can design a resilient architecture for their applications that will survive the loss of the primary region.
+For example, you can use Azure services such as [AzCopy](https://docs.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10) to schedule data backups to a Storage account in a different region. Using [Azure DNS and Azure Traffic Manager](https://docs.microsoft.com/en-us/azure/networking/disaster-recovery-dns-traffic-manager), customers can design a resilient architecture for their applications that will survive the loss of the primary region.
 
 ## Am I limited to using services within my regional pairs?
 No. While a given Azure service may rely upon a regional pair, you can host your other services in any region that satisfies your business needs. An Azure GRS storage solution may pair data in Canada Central with a peer in Canada East while using Compute resources located in East US.
 
 ## Must I use Azure regional pairs?
-No. Customers can leverage Azure services to architect a resilient service without relying on Azure's regional pairs. However, we recommend that you configure business continuity disaster recovery (BCDR) across regional pairs to benefit from isolation and improve availability. For applications that support multiple active regions, we recommend using both regions in a region pair where possible. This ensures optimal availability for applications and minimized recovery time in the event of a disaster. Whenever possible, design your application for maximum resiliency and ease of disaster recovery.
+No. Customers can leverage Azure services to architect a resilient service without relying on Azure's regional pairs. However, we recommend that you configure business continuity disaster recovery (BCDR) across regional pairs to benefit from [isolation](https://docs.microsoft.com/en-us/azure/security/fundamentals/isolation-choices) and improve [availability](https://docs.microsoft.com/en-us/azure/availability-zones/az-overview). For applications that support multiple active regions, we recommend using both regions in a region pair where possible. This ensures optimal availability for applications and minimized recovery time in the event of a disaster. Whenever possible, design your application for [maximum resiliency](https://docs.microsoft.com/en-us/azure/architecture/framework/resiliency/overview) and ease of [disaster recovery](https://docs.microsoft.com/en-us/azure/architecture/framework/resiliency/backup-and-recovery).
 
 ---
 
