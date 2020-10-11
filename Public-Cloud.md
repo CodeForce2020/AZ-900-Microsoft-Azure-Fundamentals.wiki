@@ -1,4 +1,4 @@
-# [Public Cloud](https://docs.microsoft.com/en-us/learn/modules/fundamental-azure-concepts/types-of-cloud-computing)
+# [What is Public Cloud?](https://docs.microsoft.com/en-us/learn/modules/fundamental-azure-concepts/types-of-cloud-computing)
 ---
 
 ## Public Cloud: 
