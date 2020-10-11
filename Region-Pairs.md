@@ -108,3 +108,66 @@ No. Customers can leverage Azure services to architect a resilient service witho
 | US Government | US Gov Arizona | US Gov Texas |
 | US Government	| US Gov Iowa | US Gov Virginia |
 | US Government | US Gov Virginia | US Gov Texas |
+
+---
+
+## An example of paired regions
+
+The image below illustrates a hypothetical application that uses the regional pair for disaster recovery. The green numbers highlight the cross-region activities of three Azure services (Azure compute, storage, and database) and how they're configured to replicate across regions. The unique benefits of deploying across paired regions are highlighted by the orange numbers.
+
+
+---
+
+![Paired Region](https://docs.microsoft.com/en-us/azure/media/best-practices-availability-paired-regions/pairedregionsoverview2.png)
+
+Figure 2
+
+---
+
+## Cross-region activities
+As referred to in figure 2.
+---
+
+1. ** Azure Compute (IaaS) – You must provision additional compute resources in advance to ensure resources are available in another region during a disaster. For more information, see Azure resiliency technical guidance.
+
+2. ** Azure Storage - If you're using managed disks, learn about cross-region backups with Azure Backup, and replicating VMs from one region to another with Azure Site Recovery. If you're using storage accounts, then geo-redundant storage (GRS) is configured by default when an Azure Storage account is created. With GRS, your data is automatically replicated three times within the primary region, and three times in the paired region. For more information, see Azure Storage Redundancy Options.
+
+Azure SQL Database – With Azure SQL Database Geo-Replication, you can configure asynchronous replication of transactions to any region in the world; however, we recommend you deploy these resources in a paired region for most disaster recovery scenarios. For more information, see Geo-Replication in Azure SQL Database.
+
+Azure Resource Manager - Resource Manager inherently provides logical isolation of components across regions. This means logical failures in one region are less likely to impact another.
+
+Benefits of paired regions
+Physical isolation – When possible, Azure prefers at least 300 miles of separation between datacenters in a regional pair, although this isn't practical or possible in all geographies. Physical datacenter separation reduces the likelihood of natural disasters, civil unrest, power outages, or physical network outages affecting both regions at once. Isolation is subject to the constraints within the geography (geography size, power/network infrastructure availability, regulations, etc.).
+
+Platform-provided replication - Some services such as Geo-Redundant Storage provide automatic replication to the paired region.
+
+Region recovery order – In the event of a broad outage, recovery of one region is prioritized out of every pair. Applications that are deployed across paired regions are guaranteed to have one of the regions recovered with priority. If an application is deployed across regions that are not paired, recovery might be delayed – in the worst case the chosen regions may be the last two to be recovered.
+
+Sequential updates – Planned Azure system updates are rolled out to paired regions sequentially (not at the same time) to minimize downtime, the effect of bugs, and logical failures in the rare event of a bad update.
+
+Data residency – A region resides within the same geography as its pair (with the exception of Brazil South) to meet data residency requirements for tax and law enforcement jurisdiction purposes.
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
