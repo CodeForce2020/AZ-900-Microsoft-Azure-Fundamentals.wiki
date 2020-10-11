@@ -76,4 +76,13 @@ No. Customers can leverage Azure services to architect a resilient service witho
 
 ---
 
+## Azure Regional Pairs
+---
+
+| **GEOGRAPHY** | **REGIONAL PAIR A** | **REGIONAL PAIR B** |
+|---|---|---|
+|Asia - Pacific | East Asia (Hong Kong) | Southeast Asia (Singapore) | 
+|Australia | Australia East | Australia Southeast | 
+| Australia | Australia Central | Australia Central 2 | 
+
 
