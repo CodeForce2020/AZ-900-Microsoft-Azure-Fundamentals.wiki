@@ -51,12 +51,20 @@ A regional pair consists of two regions within the same geography. Azure seriali
 
 ---
 
-Some Azure services take further advantage of paired regions to ensure business continuity and to protect against data loss. Azure provides several storage solutions that take advantage of paired regions to ensure data availability. For example, Azure Geo-redundant Storage (GRS) replicates data to a secondary region automatically, ensuring that data is durable even in the event that the primary region isn't recoverable.
+Some Azure services take further advantage of paired regions to ensure business continuity and to protect against data loss. Azure provides several [storage solutions](https://docs.microsoft.com/en-us/azure/storage/common/storage-redundancy#redundancy-in-a-secondary-region) that take advantage of paired regions to ensure data availability. 
+
+For example, [Azure Geo-redundant Storage (GRS)](https://docs.microsoft.com/en-us/azure/storage/common/storage-redundancy#geo-redundant-storage) replicates data to a secondary region automatically, ensuring that data is durable even in the event that the primary region isn't recoverable.
 
 Note that not all Azure services automatically replicate data, nor do all Azure services automatically fall-back from a failed region to its pair. In such cases, recovery and replication must be configured by the customer.
 
+---
+
 ## Can I select my regional pairs?
-No. Some Azure services rely upon regional pairs, such as Azure's redundant storage. These services don't allow you to create new regional pairings. Similarly, because Azure controls planned maintenance and recovery prioritization for regional pairs, you can't define your own regional pairs to take advantage of these services. However, you can create your own disaster recovery solution by building services in any number of regions and leveraging Azure services to pair them.
+---
+
+No. Some Azure services rely upon regional pairs, such as [Azure's redundant storage](https://docs.microsoft.com/en-us/azure/storage/common/storage-redundancy). These services don't allow you to create new regional pairings. Similarly, because Azure controls planned maintenance and recovery prioritization for regional pairs, you can't define your own regional pairs to take advantage of these services. 
+
+However, **you can create your own disaster recovery solution** by building services in any number of regions and leveraging Azure services to pair them.
 
 For example, you can use Azure services such as AzCopy to schedule data backups to a Storage account in a different region. Using Azure DNS and Azure Traffic Manager, customers can design a resilient architecture for their applications that will survive the loss of the primary region.
 
