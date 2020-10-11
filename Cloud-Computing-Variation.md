@@ -13,7 +13,7 @@ Services are offered over the public internet and available to anyone who wants 
 A private cloud consists of computing resources used exclusively by users from one business or organization. A private cloud can be physically located at your organization's on-site (on-premises) datacenter, or it can be hosted by a third-party service provider.
 
 
-## Private Cloud:
+## Hybrid Cloud:
 ---
 
 A hybrid cloud is a computing environment that combines a public cloud and a private cloud by allowing data and applications to be shared between them.
