@@ -51,6 +51,12 @@ You want to ensure your services and data are redundant so you can protect your 
 
 Conceptual graphic containing a box entitled Azure region and within that box re three separate pictures of Availability zones, each with arrows point to the other two so show connectivity.
 
+
+![Azure Availability Zone1](https://docs.microsoft.com/en-us/learn/wwl-azure/discuss-core-azure-architectural-components/media/availability-zone-1.png)
+
+---
+
+
 `Tip`
 
 `The list of supported regions is expanding - check the documentation for the latest information.`
