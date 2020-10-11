@@ -57,7 +57,7 @@ Conceptual graphic containing a box entitled Azure region and within that box re
 
 ---
 
-##Availability Zone features
+## Availability Zone features
 ---
 
 - Each availability zone is an isolation boundary containing one or more datacenters equipped with independent power, cooling, and networking.
