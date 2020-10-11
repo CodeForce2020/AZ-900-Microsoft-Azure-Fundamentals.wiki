@@ -84,5 +84,27 @@ No. Customers can leverage Azure services to architect a resilient service witho
 |Asia - Pacific | East Asia (Hong Kong) | Southeast Asia (Singapore) | 
 |Australia | Australia East | Australia Southeast | 
 | Australia | Australia Central | Australia Central 2 | 
-
-
+| Brazil | Brazil South | South Central US |
+| Canada | Canada Central | Canada East |
+| China | China North | China East |
+| China | China North 2 | China East 2 |
+| Europe | North Europe (Ireland) | West Europe (Netherlands) |
+| France | France Central | France South |
+| Germany | Germany Central | Germany Northeast |
+| India | Central India | South India |
+| India	| West India | South India |
+| Japan	| Japan East | Japan West |
+| Korea	| Korea Central | Korea South |
+| North America | East US | West US |
+| North America | East US 2 | Central US |
+| North America | North Central US | South Central US |
+| North America | West US 2 | West Central US |
+| Norway | Norway East | Norway West |
+| South Africa | South Africa North |South Africa West |
+| Switzerland | Switzerland North | Switzerland West |
+| UK| UK West | UK South |
+| United Arab Emirates | UAE North | UAE Central |
+| US Department of Defense | US DoD East | US DoD Central |
+| US Government | US Gov Arizona | US Gov Texas |
+| US Government	| US Gov Iowa | US Gov Virginia |
+| US Government | US Gov Virginia | US Gov Texas |
