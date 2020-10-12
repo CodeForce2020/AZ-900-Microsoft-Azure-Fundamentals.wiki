@@ -125,7 +125,7 @@ There are some important factors to consider when defining your resource group:
 
 If the resource group's region is temporarily unavailable, you can't update resources in the resource group because the metadata is unavailable. The resources in other regions will still function as expected, but you can't update them. For more information about building reliable applications, see [Designing reliable Azure applications](https://docs.microsoft.com/en-us/azure/architecture/checklist/resiliency-per-service).
 
-- A resource group can be used to scope access control for administrative actions. To manage a resource group, you can assign [Azure Policies](https://docs.microsoft.com/en-us/azure/governance/policy/overview), [Azure Roles](https://docs.microsoft.com/en-us/azure/role-based-access-control/role-assignments-portal), or [Resource locks]()https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources.
+- A resource group can be used to scope access control for administrative actions. To manage a resource group, you can assign [Azure Policies](https://docs.microsoft.com/en-us/azure/governance/policy/overview), [Azure Roles](https://docs.microsoft.com/en-us/azure/role-based-access-control/role-assignments-portal), or [Resource locks](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources).
 
 - You can [apply tags](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources) to a resource group. The resources in the resource group don't inherit those tags.
 
